@@ -1,0 +1,321 @@
+{
+  "meta": {
+    "siteTitle": "Nicholas Wariso-Elvis, web developer in Montréal",
+    "homeDescription": "I build booking systems, dashboards, internal tools, PWAs and AI features for independent hotels and small businesses. Based in Montréal, working in English and French.",
+    "workTitle": "Selected work",
+    "aboutTitle": "About",
+    "aboutDescription": "Who I am, how I work, and why I build software for independent hotels and small businesses.",
+    "contactTitle": "Contact",
+    "contactDescription": "Tell me about your project. I reply within 24 to 48 hours.",
+    "notFoundTitle": "Page not found"
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "home": "Home",
+    "work": "Work",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "bookCall": "Book a call",
+    "menu": "Menu",
+    "close": "Close",
+    "primary": "Primary",
+    "switchLocale": "Passer au français",
+    "localeShort": "FR"
+  },
+  "hero": {
+    "status": "Available for new projects",
+    "time": "Montréal",
+    "titleLines": [
+      "I build the software",
+      "that runs independent hotels",
+      "and small businesses."
+    ],
+    "sub": "Direct booking sites, revenue dashboards, staff tools and AI features, designed and built end to end by one developer you can actually talk to.",
+    "ctaPrimary": "Book a discovery call",
+    "ctaSecondary": "See the work",
+    "scroll": "Scroll"
+  },
+  "work": {
+    "label": "Selected work",
+    "title": "Software that runs real operations.",
+    "intro": "A booking site, the tools behind it, and a few products of my own. Each one replaced a spreadsheet, a phone call or a workaround.",
+    "colProject": "Project",
+    "colCategory": "Category",
+    "colYear": "Year",
+    "viewCase": "View case study",
+    "demoEyebrow": "Live demo",
+    "demoTitle": "Luxarna Revenue Dashboard",
+    "demoBody": "This is the actual interface pattern, running in your browser. Switch the range and hover the charts.",
+    "demoLink": "Read the case study",
+    "viewShort": "View",
+    "inDevelopment": "In development"
+  },
+  "dashboard": {
+    "title": "Revenue overview",
+    "property": "Demo property · 42 rooms",
+    "badge": "Demo data",
+    "note": "Generated in your browser. Not connected to any real client data.",
+    "rangeLabel": "Date range",
+    "ranges": {
+      "7": "7d",
+      "30": "30d",
+      "90": "90d"
+    },
+    "kpiRevenue": "Revenue",
+    "kpiOccupancy": "Occupancy",
+    "kpiAdr": "ADR",
+    "kpiBookings": "Bookings",
+    "vsPrev": "vs previous period",
+    "chartRevenue": "Revenue over time",
+    "chartRooms": "Revenue by room type",
+    "tableSummary": "Daily revenue for the selected range",
+    "date": "Date",
+    "revenue": "Revenue",
+    "roomType": "Room type",
+    "loading": "Loading the live demo…",
+    "rooms": {
+      "standard": "Standard Queen",
+      "deluxe": "Deluxe King",
+      "suite": "Junior Suite",
+      "family": "Family Room"
+    },
+    "tooltipDetail": "{rooms} rooms sold · ADR {adr}",
+    "pts": "pts",
+    "up": "Up",
+    "down": "Down",
+    "share": "{share} of revenue"
+  },
+  "services": {
+    "label": "Services",
+    "title": "Four things I do well.",
+    "youGet": "What you get",
+    "items": [
+      {
+        "title": "Booking and payments",
+        "body": "A direct booking website that takes reservations and payments without sending guests to a third party first.",
+        "deliverables": [
+          "Fast, bilingual booking flow",
+          "Stripe payments and deposits",
+          "Availability and rate rules",
+          "Confirmation emails your guests trust"
+        ]
+      },
+      {
+        "title": "Dashboards and internal tools",
+        "body": "The numbers you check every morning, in one screen instead of five spreadsheets. Plus the tools your team uses all day.",
+        "deliverables": [
+          "Revenue and occupancy dashboards",
+          "Role-based staff tools",
+          "Exports your accountant can use",
+          "Connections to the systems you already have"
+        ]
+      },
+      {
+        "title": "Progressive web apps",
+        "body": "App-like tools that install from the browser, work on any phone and keep working when the Wi-Fi drops.",
+        "deliverables": [
+          "Installable on iOS and Android",
+          "Offline-ready screens",
+          "Push notifications where they help",
+          "One codebase, no app store fees"
+        ]
+      },
+      {
+        "title": "AI features",
+        "body": "Practical AI where it saves real time: answering guest questions, summarising reports, analysing video or documents.",
+        "deliverables": [
+          "Assistants trained on your own content",
+          "Document and video analysis",
+          "Clear limits and human review",
+          "Costs you can predict"
+        ]
+      }
+    ]
+  },
+  "process": {
+    "label": "Process",
+    "title": "From first call to running software.",
+    "steps": [
+      {
+        "title": "Discovery call",
+        "time": "30 minutes",
+        "body": "We talk through how things work today, what's slowing you down, and whether I'm the right fit. You leave with a clear next step either way."
+      },
+      {
+        "title": "Working prototype",
+        "time": "About 2 weeks",
+        "body": "Instead of a long document, you get something you can click. We adjust it together with your team until it fits how you actually work."
+      },
+      {
+        "title": "Launch",
+        "time": "Weeks 3 to 8",
+        "body": "I build the real thing, test it with your data, train your staff and launch. Timing depends on scope, and I'll tell you up front."
+      },
+      {
+        "title": "Ongoing support",
+        "time": "Monthly",
+        "body": "Fixes, small improvements and a direct line to me. No ticket queue, no account manager in between."
+      }
+    ]
+  },
+  "stack": {
+    "label": "Stack",
+    "title": "Tools I trust in production.",
+    "hint": "Move your cursor across the grid."
+  },
+  "testimonials": {
+    "label": "Kind words",
+    "title": "What clients say."
+  },
+  "cta": {
+    "title": "Let's build something.",
+    "body": "Tell me what's slowing your business down. I'll tell you honestly whether software is the answer.",
+    "primary": "Start a project",
+    "secondary": "Or book a call"
+  },
+  "footer": {
+    "closing": "Have a project in mind?",
+    "emailLabel": "Email",
+    "copy": "Copy email",
+    "copied": "Copied",
+    "elsewhere": "Elsewhere",
+    "contactPage": "Contact page",
+    "backToTop": "Back to top",
+    "rights": "All rights reserved.",
+    "location": "Montréal, Québec",
+    "navLabel": "Navigation"
+  },
+  "caseStudy": {
+    "role": "Role",
+    "year": "Year",
+    "stack": "Stack",
+    "live": "Visit live site",
+    "problem": "The problem",
+    "built": "What I built",
+    "features": "Key features",
+    "results": "Results",
+    "resultsNote": "Figures to be confirmed with real data.",
+    "gallery": "Gallery",
+    "demo": "Try the live demo",
+    "next": "Next project",
+    "back": "All work",
+    "mediaSoon": "Media coming soon",
+    "inDevelopment": "In development",
+    "inDevelopmentNote": "This product is still being built. What you see here is a work in progress.",
+    "code": "Code on GitHub"
+  },
+  "about": {
+    "label": "About",
+    "title": "One developer, close to the people who use the software.",
+    "story": [
+      "I'm Nicholas Wariso-Elvis, a web developer based in Montréal. I build software for independent hotels and small businesses: the booking site guests see, and the tools the team uses behind the scenes.",
+      "[PLACEHOLDER: how you got into this work. For example, the moment you saw a hotel team running everything from spreadsheets and decided to build something better.]",
+      "Most of my clients don't have an IT department. They need someone who can understand the business, design the right tool and build it properly, without a team of ten in between. That's the job I do."
+    ],
+    "photoAlt": "Portrait of Nicholas Wariso-Elvis",
+    "photoPlaceholder": "Photo coming soon",
+    "howLabel": "How I work",
+    "how": [
+      {
+        "title": "You talk to the person building it",
+        "body": "No hand-offs. The person on the discovery call is the person writing the code."
+      },
+      {
+        "title": "Working software early",
+        "body": "You see a clickable prototype within about two weeks, not a slide deck."
+      },
+      {
+        "title": "Built to be fast",
+        "body": "Fast pages convert better and work on the hotel lobby's Wi-Fi. I treat speed as a feature."
+      },
+      {
+        "title": "Plain answers",
+        "body": "If something isn't worth building, I'll say so, even if it means a smaller project."
+      }
+    ],
+    "languagesLabel": "Languages",
+    "languages": [
+      {
+        "name": "English",
+        "level": "Fluent, working language"
+      },
+      {
+        "name": "Français",
+        "level": "[PLACEHOLDER: your level, e.g. Courant, langue de travail]"
+      }
+    ],
+    "basedLabel": "Based in",
+    "based": "Montréal, Québec. Working with clients across Québec, Canada and remotely.",
+    "ctaTitle": "Want to work together?",
+    "cta": "Get in touch"
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Tell me about your project.",
+    "intro": "A few details help me come back with a useful answer instead of more questions.",
+    "name": "Name",
+    "email": "Email",
+    "company": "Company",
+    "optional": "optional",
+    "projectType": "Project type",
+    "budget": "Budget",
+    "timeline": "Timeline",
+    "message": "Message",
+    "messagePlaceholder": "What are you trying to fix or build? What do you use today?",
+    "select": "Choose one",
+    "projectTypes": {
+      "booking": "Booking site",
+      "dashboard": "Dashboard / internal tool",
+      "pwa": "PWA",
+      "ai": "AI feature",
+      "other": "Other"
+    },
+    "budgets": {
+      "lt5": "Under $5,000",
+      "5to15": "$5,000 to $15,000",
+      "15to30": "$15,000 to $30,000",
+      "gt30": "$30,000+",
+      "unsure": "Not sure yet"
+    },
+    "timelines": {
+      "asap": "As soon as possible",
+      "1to3": "1 to 3 months",
+      "3to6": "3 to 6 months",
+      "flexible": "Flexible"
+    },
+    "honeypot": "Leave this field empty",
+    "submit": "Send message",
+    "sending": "Sending…",
+    "successTitle": "Message sent.",
+    "successBody": "Thanks. I'll reply within 24 to 48 hours from {email}.",
+    "sendAnother": "Send another message",
+    "errors": {
+      "nameRequired": "Please enter your name.",
+      "emailRequired": "Please enter your email.",
+      "emailInvalid": "That email doesn't look right.",
+      "projectTypeRequired": "Pick the closest project type.",
+      "budgetRequired": "Pick a budget range, or \"Not sure yet\".",
+      "timelineRequired": "Pick a timeline.",
+      "messageShort": "A couple of sentences, please (at least 20 characters).",
+      "summary": "Please fix the highlighted fields.",
+      "server": "Something went wrong on my side. Please email me directly at {email}.",
+      "rateLimited": "Too many messages in a short time. Please try again in a few minutes."
+    },
+    "asideEmail": "Email",
+    "copy": "Click to copy",
+    "copied": "Copied",
+    "asideCall": "Prefer to talk?",
+    "callCta": "Book a 30-minute call",
+    "asideElsewhere": "Elsewhere",
+    "reply": "I reply within 24 to 48 hours.",
+    "localTime": "Local time in Montréal"
+  },
+  "notFound": {
+    "label": "Error 404",
+    "title": "This page doesn't exist.",
+    "body": "The link may be old, or the page has moved. The work is still here.",
+    "home": "Back to home",
+    "work": "See the work"
+  }
+}
