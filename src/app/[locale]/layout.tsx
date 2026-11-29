@@ -44,7 +44,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       images: [ogImage(locale)],
     },
     twitter: { card: 'summary_large_image', images: [ogImage(locale).url] },
-    formatDetection: { telephone: false },
+        formatDetection: { telephone: false },
+    verification: site.googleVerification ? { google: site.googleVerification } : undefined,
   };
 }
 

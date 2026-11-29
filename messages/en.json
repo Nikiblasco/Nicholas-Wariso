@@ -1,10 +1,10 @@
 {
   "meta": {
-    "siteTitle": "Nicholas Wariso-Elvis, web developer in Montréal",
-    "homeDescription": "I build booking systems, dashboards, internal tools, PWAs and AI features for independent hotels and small businesses. Based in Montréal, working in English and French.",
+        "siteTitle": "Nicholas Wariso-Elvis | Web Developer in Québec",
+    "homeDescription": "Web developer in Québec. I build websites, booking systems, dashboards and AI tools for small businesses. Bilingual English/French.",
     "workTitle": "Selected work",
     "aboutTitle": "About",
-    "aboutDescription": "Who I am, how I work, and why I build software for independent hotels and small businesses.",
+    "aboutDescription": "Who I am, how I work, and why I build software for small businesses.",
     "contactTitle": "Contact",
     "contactDescription": "Tell me about your project. I reply within 24 to 48 hours.",
     "notFoundTitle": "Page not found"
@@ -27,11 +27,11 @@
     "status": "Available for new projects",
     "time": "Montréal",
     "titleLines": [
-      "I build the software",
-      "that runs independent hotels",
-      "and small businesses."
+      "I build intelligent software",
+      "that improves business efficiency"
+      
     ],
-    "sub": "Direct booking sites, revenue dashboards, staff tools and AI features, designed and built end to end by one developer you can actually talk to.",
+    "sub": "Direct booking sites, Operational and Revenue dashboards, Staff tools and AI features.",
     "ctaPrimary": "Book a discovery call",
     "ctaSecondary": "See the work",
     "scroll": "Scroll"
@@ -92,23 +92,23 @@
     "youGet": "What you get",
     "items": [
       {
-        "title": "Booking and payments",
-        "body": "A direct booking website that takes reservations and payments without sending guests to a third party first.",
+        "title": "Website and Web application development",
+        "body": "Modern, responsive websites and web applications that help businesses attract customers, streamline operations and grow online. From booking experiences and payments to automated workflows, I build digital solutions that work for your business.",
         "deliverables": [
-          "Fast, bilingual booking flow",
-          "Stripe payments and deposits",
-          "Availability and rate rules",
-          "Confirmation emails your guests trust"
+          "Fast, bilingual booking experiences",
+          "Secure online payments and deposits",
+          "Flexible availability and pricing rules",
+          "Automated booking confirmation emails"
         ]
       },
       {
-        "title": "Dashboards and internal tools",
-        "body": "The numbers you check every morning, in one screen instead of five spreadsheets. Plus the tools your team uses all day.",
+        "title": "Revenue dashboards and Business intelligence",
+        "body": "The numbers you check every morning, in one screen instead of five spreadsheets. Get a clearer picture of your revenue, performance and daily operations, alongside the tools your team needs to work more efficiently.",
         "deliverables": [
-          "Revenue and occupancy dashboards",
-          "Role-based staff tools",
-          "Exports your accountant can use",
-          "Connections to the systems you already have"
+          "Operational and Revenue dashboards",
+          " Custom internal work flows",
+          "Reports and exports for accounting",
+          "Integrations with your existing systems"
         ]
       },
       {
@@ -125,7 +125,7 @@
         "title": "AI features",
         "body": "Practical AI where it saves real time: answering guest questions, summarising reports, analysing video or documents.",
         "deliverables": [
-          "Assistants trained on your own content",
+          "AI assistants built around your business content",
           "Document and video analysis",
           "Clear limits and human review",
           "Costs you can predict"
@@ -140,22 +140,22 @@
       {
         "title": "Discovery call",
         "time": "30 minutes",
-        "body": "We talk through how things work today, what's slowing you down, and whether I'm the right fit. You leave with a clear next step either way."
+        "body": "We discuss how your business operates, what's slowing your team down and what you'd like to improve. You'll leave with a clearer direction, a practical plan and an honest assessment of whether software is the right solution."
       },
       {
         "title": "Working prototype",
         "time": "About 2 weeks",
-        "body": "Instead of a long document, you get something you can click. We adjust it together with your team until it fits how you actually work."
+        "body": "No lengthy documents or guesswork. You'll get a working prototype you can explore, test and give feedback on. We refine it together until it reflects your workflow and priorities."
       },
       {
         "title": "Launch",
-        "time": "Weeks 3 to 8",
-        "body": "I build the real thing, test it with your data, train your staff and launch. Timing depends on scope, and I'll tell you up front."
+        "time": "Weeks 3 to 5",
+        "body": "Once the prototype is approved, I build and test the final solution using your real workflows and data. I prepare your team for the transition and handle the launch, with a clear timeline established before development begins."
       },
       {
         "title": "Ongoing support",
         "time": "Monthly",
-        "body": "Fixes, small improvements and a direct line to me. No ticket queue, no account manager in between."
+        "body": "After launch, I'm still your point of contact for fixes, improvements and ongoing support. No ticket queues or account managers — just direct communication with the developer who built your software."
       }
     ]
   },
@@ -170,7 +170,7 @@
   },
   "cta": {
     "title": "Let's build something.",
-    "body": "Tell me what's slowing your business down. I'll tell you honestly whether software is the answer.",
+    "body": "Tell me what's slowing your business down. I'll tell you honestly whether a customized software is the answer.",
     "primary": "Start a project",
     "secondary": "Or book a call"
   },
@@ -209,7 +209,7 @@
     "label": "About",
     "title": "One developer, close to the people who use the software.",
     "story": [
-      "I'm Nicholas Wariso-Elvis, a web developer based in Montréal. I build software for independent hotels and small businesses: the booking site guests see, and the tools the team uses behind the scenes.",
+      "I'm Nicholas Wariso-Elvis, a web developer based in Montréal. I build software for small businesses: the booking site guests see, and the tools the team uses behind the scenes.",
       "[PLACEHOLDER: how you got into this work. For example, the moment you saw a hotel team running everything from spreadsheets and decided to build something better.]",
       "Most of my clients don't have an IT department. They need someone who can understand the business, design the right tool and build it properly, without a team of ten in between. That's the job I do."
     ],
@@ -272,10 +272,10 @@
       "other": "Other"
     },
     "budgets": {
-      "lt5": "Under $5,000",
-      "5to15": "$5,000 to $15,000",
-      "15to30": "$15,000 to $30,000",
-      "gt30": "$30,000+",
+      "lt5": "Under $1,000",
+      "5to15": "$2,000 to $5,000",
+      "15to30": "$5,000 to $7,000",
+      "gt30": "$10,000+",
       "unsure": "Not sure yet"
     },
     "timelines": {

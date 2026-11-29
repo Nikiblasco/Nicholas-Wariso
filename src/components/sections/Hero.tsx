@@ -34,11 +34,11 @@ export async function Hero({ locale }: { locale: string }) {
 
         {/* Sub + CTAs */}
         <div className="grid gap-8 border-t border-line pt-8 md:grid-cols-12 md:items-end">
-          <p className="fade-up max-w-[46ch] text-lead text-muted md:col-span-6" style={{ ['--d' as string]: '0.55s' }}>
+          <p className="fade-up max-w-[30ch] text-[clamp(1.375rem,2.3vw,2rem)] leading-[1.3] tracking-[-0.015em] text-fg/90 md:col-span-6" style={{ ['--d' as string]: '0.55s' }}>
             {t('sub')}
           </p>
           <div className="fade-up flex flex-wrap gap-3 md:col-span-6 md:justify-end" style={{ ['--d' as string]: '0.7s' }}>
-            <ExternalButton href={site.links.calendly}>{t('ctaPrimary')}</ExternalButton>
+            <ExternalButton href={site.links.calendly} className="cta-glow">{t('ctaPrimary')}</ExternalButton>
             <ButtonLink href="/#work" variant="ghost" arrow={false}>
               {t('ctaSecondary')}
               <span aria-hidden="true" className="ml-1 inline-block transition-transform duration-500 ease-out-expo group-hover:translate-y-0.5">

@@ -1,10 +1,10 @@
 {
   "meta": {
-    "siteTitle": "Nicholas Wariso-Elvis, développeur web à Montréal",
-    "homeDescription": "Je conçois des systèmes de réservation, des tableaux de bord, des outils internes, des PWA et des fonctions d'IA pour les hôtels indépendants et les PME. Basé à Montréal, en français et en anglais.",
+        "siteTitle": "Nicholas Wariso-Elvis | Développeur web au Québec",
+    "homeDescription": "Développeur web au Québec. Sites web, systèmes de réservation, tableaux de bord et outils d'IA pour les petites entreprises. Bilingue français/anglais.",
     "workTitle": "Projets choisis",
     "aboutTitle": "À propos",
-    "aboutDescription": "Qui je suis, ma façon de travailler, et pourquoi je développe des logiciels pour les hôtels indépendants et les PME.",
+    "aboutDescription": "Qui je suis, ma façon de travailler, et pourquoi je développe des logiciels pour les petites entreprises.",
     "contactTitle": "Contact",
     "contactDescription": "Parlez-moi de votre projet. Je réponds en 24 à 48 heures.",
     "notFoundTitle": "Page introuvable"
@@ -27,26 +27,25 @@
     "status": "Disponible pour de nouveaux projets",
     "time": "Montréal",
     "titleLines": [
-      "Je développe les logiciels",
-      "qui font rouler les hôtels",
-      "indépendants et les PME."
+      "Je conçois des logiciels intelligents",
+      "qui rendent les entreprises plus efficaces"
     ],
-    "sub": "Sites de réservation directe, tableaux de bord de revenus, outils pour le personnel et fonctions d'IA, conçus et développés de A à Z par un seul développeur, joignable directement.",
+    "sub": "Sites de réservation directe, tableaux de bord opérationnels et financiers, outils pour le personnel et fonctions d'IA.",
     "ctaPrimary": "Réserver un appel découverte",
     "ctaSecondary": "Voir les projets",
     "scroll": "Défiler"
   },
   "work": {
     "label": "Projets choisis",
-    "title": "Des logiciels qui font rouler de vraies opérations.",
-    "intro": "Un site de réservation, les outils derrière, et quelques produits à moi. Chacun a remplacé un tableur, un appel ou un contournement.",
+    "title": "Des logiciels qui font tourner de vraies opérations.",
+    "intro": "Un site de réservation, les outils qui le soutiennent et quelques produits à moi. Chacun a remplacé un tableur, un appel téléphonique ou une solution de fortune.",
     "colProject": "Projet",
     "colCategory": "Catégorie",
     "colYear": "Année",
     "viewCase": "Voir l'étude de cas",
     "demoEyebrow": "Démo en direct",
     "demoTitle": "Tableau de bord des revenus Luxarna",
-    "demoBody": "C'est la vraie interface, qui tourne dans votre navigateur. Changez la période et survolez les graphiques.",
+    "demoBody": "C'est le vrai modèle d'interface, qui tourne dans votre navigateur. Changez la période et survolez les graphiques.",
     "demoLink": "Lire l'étude de cas",
     "viewShort": "Voir",
     "inDevelopment": "En développement"
@@ -92,95 +91,95 @@
     "youGet": "Ce que vous obtenez",
     "items": [
       {
-        "title": "Réservations et paiements",
-        "body": "Un site de réservation directe qui prend les réservations et les paiements sans envoyer vos clients chez un intermédiaire d'abord.",
+        "title": "Développement de sites et d'applications web",
+        "body": "Des sites et des applications web modernes et adaptatifs qui aident les entreprises à attirer des clients, à simplifier leurs opérations et à croître en ligne. Des réservations aux paiements en passant par l'automatisation, je conçois des solutions numériques qui travaillent pour votre entreprise.",
         "deliverables": [
-          "Parcours de réservation rapide et bilingue",
-          "Paiements et dépôts avec Stripe",
-          "Règles de disponibilité et de tarifs",
-          "Courriels de confirmation fiables"
+          "Réservations rapides et bilingues",
+          "Paiements et dépôts en ligne sécurisés",
+          "Règles de disponibilité et de prix flexibles",
+          "Courriels de confirmation de réservation automatiques"
         ]
       },
       {
-        "title": "Tableaux de bord et outils internes",
-        "body": "Les chiffres que vous consultez chaque matin, sur un seul écran au lieu de cinq tableurs. Et les outils que votre équipe utilise toute la journée.",
+        "title": "Tableaux de bord et intelligence d'affaires",
+        "body": "Les chiffres que vous consultez chaque matin, sur un seul écran plutôt que dans cinq tableurs. Ayez une vision claire de vos revenus, de votre performance et de vos opérations quotidiennes, avec les outils dont votre équipe a besoin pour travailler plus efficacement.",
         "deliverables": [
-          "Tableaux de bord revenus et occupation",
-          "Outils pour le personnel selon les rôles",
-          "Exports utiles pour votre comptable",
-          "Liens avec les systèmes que vous avez déjà"
+          "Tableaux de bord opérationnels et financiers",
+          "Flux de travail internes sur mesure",
+          "Rapports et exportations pour la comptabilité",
+          "Intégrations avec vos systèmes existants"
         ]
       },
       {
         "title": "Applications web progressives",
-        "body": "Des outils qui s'installent depuis le navigateur, fonctionnent sur n'importe quel téléphone et continuent de marcher quand le Wi-Fi lâche.",
+        "body": "Des outils comme des applications, qui s'installent depuis le navigateur, fonctionnent sur n'importe quel téléphone et continuent de marcher quand le Wi-Fi coupe.",
         "deliverables": [
-          "Installable sur iOS et Android",
+          "Installables sur iOS et Android",
           "Écrans utilisables hors ligne",
-          "Notifications quand elles sont utiles",
-          "Un seul code, aucuns frais de magasin d'applis"
+          "Notifications push quand elles sont utiles",
+          "Un seul code, aucuns frais d'App Store"
         ]
       },
       {
         "title": "Fonctions d'IA",
-        "body": "De l'IA concrète, là où elle fait gagner du vrai temps : répondre aux questions des clients, résumer des rapports, analyser des vidéos ou des documents.",
+        "body": "De l'IA pratique là où elle fait vraiment gagner du temps : répondre aux questions des clients, résumer des rapports, analyser des vidéos ou des documents.",
         "deliverables": [
-          "Assistants nourris de votre propre contenu",
+          "Assistants IA construits autour du contenu de votre entreprise",
           "Analyse de documents et de vidéos",
-          "Limites claires et validation humaine",
+          "Limites claires et révision humaine",
           "Des coûts prévisibles"
         ]
       }
     ]
   },
   "process": {
-    "label": "Démarche",
-    "title": "Du premier appel au logiciel en marche.",
+    "label": "Processus",
+    "title": "Du premier appel au logiciel en fonction.",
     "steps": [
       {
         "title": "Appel découverte",
         "time": "30 minutes",
-        "body": "On parle de votre fonctionnement actuel, de ce qui vous ralentit, et de si je suis la bonne personne. Vous repartez avec une prochaine étape claire, peu importe la réponse."
+        "body": "Nous parlons du fonctionnement de votre entreprise, de ce qui ralentit votre équipe et de ce que vous aimeriez améliorer. Vous repartez avec une direction plus claire, un plan concret et un avis honnête sur la pertinence d'un logiciel."
       },
       {
         "title": "Prototype fonctionnel",
         "time": "Environ 2 semaines",
-        "body": "Au lieu d'un long document, vous recevez quelque chose de cliquable. On l'ajuste avec votre équipe jusqu'à ce qu'il colle à votre vraie façon de travailler."
+        "body": "Pas de longs documents ni de suppositions. Vous recevez un prototype fonctionnel que vous pouvez explorer, tester et commenter. Nous l'ajustons ensemble jusqu'à ce qu'il reflète votre façon de travailler et vos priorités."
       },
       {
         "title": "Lancement",
-        "time": "Semaines 3 à 8",
-        "body": "Je développe la version finale, je la teste avec vos données, je forme votre personnel et on lance. Le délai dépend de l'ampleur, et je vous le dis d'avance."
+        "time": "Semaines 3 à 5",
+        "body": "Une fois le prototype approuvé, je construis et teste la solution finale avec vos vrais processus et vos vraies données. Je prépare votre équipe à la transition et je m'occupe du lancement, selon un échéancier clair établi avant le début du développement."
       },
       {
         "title": "Soutien continu",
         "time": "Mensuel",
-        "body": "Corrections, petites améliorations et une ligne directe avec moi. Pas de file de billets, pas d'intermédiaire."
+        "body": "Après le lancement, je reste votre personne-ressource pour les corrections, les améliorations et le soutien continu. Pas de file de billets ni de gestionnaire de compte : vous parlez directement au développeur qui a construit votre logiciel."
       }
     ]
   },
   "stack": {
     "label": "Outils",
-    "title": "Des outils éprouvés en production.",
+    "title": "Les outils en qui j'ai confiance en production.",
     "hint": "Promenez votre curseur sur la grille."
   },
   "testimonials": {
-    "label": "Témoignages",
+    "label": "Bons mots",
     "title": "Ce que disent les clients."
   },
   "cta": {
     "title": "Construisons quelque chose.",
-    "body": "Dites-moi ce qui ralentit votre entreprise. Je vous dirai franchement si un logiciel est la bonne réponse.",
+    "body": "Dites-moi ce qui ralentit votre entreprise. Je vous dirai honnêtement si un logiciel sur mesure est la solution.",
     "primary": "Démarrer un projet",
     "secondary": "Ou réserver un appel"
   },
   "footer": {
-    "closing": "Un projet en tête?",
+    "closing": "Vous avez un projet en tête?",
     "emailLabel": "Courriel",
     "copy": "Copier le courriel",
     "copied": "Copié",
     "elsewhere": "Ailleurs",
-    "contactPage": "Page contact",
+    "contactPage": "Page de contact",
     "backToTop": "Retour en haut",
     "rights": "Tous droits réservés.",
     "location": "Montréal, Québec",
@@ -190,17 +189,17 @@
     "role": "Rôle",
     "year": "Année",
     "stack": "Outils",
-    "live": "Voir le site en ligne",
+    "live": "Visiter le site",
     "problem": "Le problème",
     "built": "Ce que j'ai construit",
-    "features": "Fonctions clés",
+    "features": "Fonctionnalités clés",
     "results": "Résultats",
-    "resultsNote": "Chiffres à confirmer avec les vraies données.",
+    "resultsNote": "Chiffres à confirmer avec de vraies données.",
     "gallery": "Galerie",
     "demo": "Essayer la démo",
     "next": "Projet suivant",
     "back": "Tous les projets",
-    "mediaSoon": "Visuels à venir",
+    "mediaSoon": "Médias à venir",
     "inDevelopment": "En développement",
     "inDevelopmentNote": "Ce produit est encore en construction. Ce que vous voyez ici est un travail en cours.",
     "code": "Code sur GitHub"
@@ -209,8 +208,8 @@
     "label": "À propos",
     "title": "Un seul développeur, proche des gens qui utilisent le logiciel.",
     "story": [
-      "Je suis Nicholas Wariso-Elvis, développeur web basé à Montréal. Je développe des logiciels pour les hôtels indépendants et les PME : le site de réservation que voient les clients, et les outils que l'équipe utilise en coulisses.",
-      "[PLACEHOLDER : comment vous êtes arrivé à ce métier. Par exemple, le moment où vous avez vu une équipe d'hôtel tout gérer dans des tableurs et décidé de construire mieux.]",
+      "Je suis Nicholas Wariso-Elvis, développeur web basé à Montréal. Je conçois des logiciels pour les petites entreprises : le site de réservation que voient les clients, et les outils que l'équipe utilise en coulisses.",
+      "[PLACEHOLDER : comment vous êtes arrivé à ce travail. Par exemple, le moment où vous avez vu une équipe d'hôtel tout gérer dans des tableurs et avez décidé de construire quelque chose de mieux.]",
       "La plupart de mes clients n'ont pas de service informatique. Ils ont besoin de quelqu'un qui comprend l'entreprise, conçoit le bon outil et le construit correctement, sans une équipe de dix personnes entre les deux. C'est ce que je fais."
     ],
     "photoAlt": "Portrait de Nicholas Wariso-Elvis",
@@ -218,27 +217,27 @@
     "howLabel": "Ma façon de travailler",
     "how": [
       {
-        "title": "Vous parlez à la personne qui construit",
-        "body": "Aucun relais. La personne de l'appel découverte est celle qui écrit le code."
+        "title": "Vous parlez à la personne qui le construit",
+        "body": "Aucun intermédiaire. La personne à l'appel découverte est celle qui écrit le code."
       },
       {
-        "title": "Du logiciel fonctionnel, tôt",
+        "title": "Un logiciel fonctionnel tôt",
         "body": "Vous voyez un prototype cliquable en environ deux semaines, pas une présentation."
       },
       {
-        "title": "Pensé pour être rapide",
-        "body": "Une page rapide convertit mieux et marche sur le Wi-Fi du lobby. Je traite la vitesse comme une fonction."
+        "title": "Conçu pour être rapide",
+        "body": "Les pages rapides convertissent mieux et fonctionnent sur le Wi-Fi du hall de l'hôtel. Je traite la vitesse comme une fonctionnalité."
       },
       {
-        "title": "Des réponses franches",
-        "body": "Si quelque chose ne vaut pas la peine d'être construit, je vous le dis, même si le projet devient plus petit."
+        "title": "Des réponses claires",
+        "body": "Si quelque chose ne vaut pas la peine d'être construit, je vous le dirai, même si le projet devient plus petit."
       }
     ],
     "languagesLabel": "Langues",
     "languages": [
       {
-        "name": "English",
-        "level": "Fluent, working language"
+        "name": "Anglais",
+        "level": "Courant, langue de travail"
       },
       {
         "name": "Français",
@@ -246,7 +245,7 @@
       }
     ],
     "basedLabel": "Basé à",
-    "based": "Montréal, Québec. Avec des clients partout au Québec, au Canada et à distance.",
+    "based": "Montréal, Québec. Je travaille avec des clients partout au Québec, au Canada et à distance.",
     "ctaTitle": "Envie de travailler ensemble?",
     "cta": "Me contacter"
   },
@@ -272,10 +271,10 @@
       "other": "Autre"
     },
     "budgets": {
-      "lt5": "Moins de 5 000 $",
-      "5to15": "5 000 $ à 15 000 $",
-      "15to30": "15 000 $ à 30 000 $",
-      "gt30": "30 000 $ et plus",
+      "lt5": "Moins de 1 000 $",
+      "5to15": "2 000 $ à 5 000 $",
+      "15to30": "5 000 $ à 7 000 $",
+      "gt30": "10 000 $ et plus",
       "unsure": "Je ne sais pas encore"
     },
     "timelines": {
@@ -314,7 +313,7 @@
   "notFound": {
     "label": "Erreur 404",
     "title": "Cette page n'existe pas.",
-    "body": "Le lien est peut-être ancien, ou la page a changé d'adresse. Les projets, eux, sont toujours là.",
+    "body": "Le lien est peut-être ancien, ou la page a été déplacée. Les projets, eux, sont toujours là.",
     "home": "Retour à l'accueil",
     "work": "Voir les projets"
   }

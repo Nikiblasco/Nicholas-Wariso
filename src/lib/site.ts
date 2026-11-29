@@ -1,12 +1,10 @@
-/**
- * Single source of truth for personal details and external links.
- * Replace every value marked REPLACE before deploying.
- */
+
 export const site = {
   name: 'Nicholas Wariso-Elvis',
   shortName: 'Nicholas Wariso',
   monogram: 'NW',
   email: 'nicholaswariso@gmail.com',
+  googleVerification: '_ez5U_3vDZRWqh7kal0BjwhupWlmRmIa5qZhZFbQCHg',
   city: 'Montréal',
   timeZone: 'America/Toronto',
   url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://nicholaswariso.com',
