@@ -780,3 +780,23 @@ html.has-cursor select {
 @media (prefers-reduced-motion: reduce) {
   .niki-aurora span { animation: none; }
 }
+
+/* Small phones (Galaxy S22 is 360px wide): everything must fit with no sideways scroll */
+.niki-demo { max-width: 100%; }
+@media (max-width: 480px) {
+  .niki-demo { border-radius: 22px; }
+  .niki-status { display: none; }
+  .niki-logo { font-size: 0.95rem; letter-spacing: 0.2em; }
+  .niki-display { min-height: 7.5rem; padding: 1rem; }
+  .niki-hint { font-size: 0.82rem; }
+  .niki-keypad { padding: 0.5rem; }
+  .niki-tabs { gap: 0.1rem; }
+  .niki-tabs button { padding: 0.35rem 0.55rem; font-size: 0.75rem; }
+  .niki-ctl { min-width: 2rem; height: 1.9rem; padding: 0 0.35rem; }
+  .niki-pad { gap: 0.3rem; }
+  .niki-key { height: 2.4rem; font-size: 0.95rem; border-radius: 10px; }
+  .niki-key.fn { font-size: 0.78rem; }
+  .niki-input input { font-size: 0.95rem; padding: 0.5rem; }
+  .niki-input button { width: 2.9rem; }
+  .niki-open { width: 100%; justify-content: center; }
+}

@@ -321,9 +321,9 @@ export default function NikiDemo() {
     <div className="niki-demo" role="region" aria-label={t('aria')}>
       <div className="niki-aurora" aria-hidden="true"><span /><span /><span /></div>
 
-      <div className="relative grid gap-4 p-3 sm:p-4 lg:grid-cols-[minmax(0,400px)_minmax(0,1fr)]">
+      <div className="relative grid grid-cols-1 gap-4 p-3 sm:p-4 lg:grid-cols-[minmax(0,400px)_minmax(0,1fr)]">
         {/* ============ Calculator ============ */}
-        <div className="flex flex-col gap-3">
+        <div className="flex min-w-0 flex-col gap-3">
           <header className="flex items-center justify-between gap-3 px-1 pt-1">
             <p className="niki-logo"><b>∑</b> NIKI</p>
             <div className="flex items-center gap-2">
@@ -401,7 +401,7 @@ export default function NikiDemo() {
           </form>
 
           <div className="niki-glass niki-keypad" onMouseDown={(e) => e.preventDefault()}>
-            <div className="flex items-center justify-between gap-2">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="niki-tabs" role="tablist" aria-label={t('keypad')}>
                 {(['num', 'func', 'trig'] as const).map((p) => (
                   <button key={p} type="button" role="tab" aria-selected={pad === p} className={cn(pad === p && 'on')} onClick={() => setPad(p)}>
@@ -436,7 +436,7 @@ export default function NikiDemo() {
         </div>
 
         {/* ============ Graph ============ */}
-        <div className="niki-glass flex min-h-[380px] flex-col overflow-hidden lg:min-h-0">
+        <div className="niki-glass flex min-h-[380px] min-w-0 flex-col overflow-hidden lg:min-h-0">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 px-3 py-2.5">
             <div className="niki-seg" role="group" aria-label={t('graph')}>
               <button type="button" aria-pressed={dim === 2} className={cn(dim === 2 && 'on')} onClick={() => setDim(2)}>2D</button>
@@ -488,8 +488,8 @@ export default function NikiDemo() {
       </div>
 
       {/* ============ Try + install ============ */}
-      <div className="relative flex flex-col gap-3 border-t border-white/10 px-3 pb-4 pt-3 sm:px-4">
-        <div className="flex items-center gap-2 overflow-x-auto pb-1 [scrollbar-width:none]">
+      <div className="relative flex min-w-0 flex-col gap-3 border-t border-white/10 px-3 pb-4 pt-3 sm:px-4">
+        <div className="flex min-w-0 items-center gap-2 overflow-x-auto pb-1 [scrollbar-width:none]">
           <span className="shrink-0 font-mono text-[0.7rem] uppercase tracking-[0.14em] text-[#8a8fb5]">{t('try')}</span>
           {SHOWCASE.map((s) => (
             <button key={s.input} type="button" className="niki-chip shrink-0 font-mono" onClick={() => tryExample(s)}>
