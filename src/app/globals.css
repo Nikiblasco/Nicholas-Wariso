@@ -782,7 +782,11 @@ html.has-cursor select {
 }
 
 /* Small phones (Galaxy S22 is 360px wide): everything must fit with no sideways scroll */
-.niki-demo { max-width: 100%; }
+.niki-demo {
+  max-width: 100%;
+  /* Never let wide content (like the scrolling example chips) widen the page layout */
+  contain: inline-size;
+}
 @media (max-width: 480px) {
   .niki-demo { border-radius: 22px; }
   .niki-status { display: none; }

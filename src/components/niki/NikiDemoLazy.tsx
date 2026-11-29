@@ -11,7 +11,7 @@ export function NikiDemoLazy() {
   const t = useTranslations('niki');
   const [ref, near] = useInViewOnce<HTMLDivElement>('600px 0px 600px 0px');
   return (
-    <div ref={ref} className="min-h-[640px]">
+    <div ref={ref} className="min-h-[640px] w-full min-w-0">
       {near ? (
         <NikiDemo />
       ) : (

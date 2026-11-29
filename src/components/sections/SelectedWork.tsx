@@ -27,7 +27,7 @@ export async function SelectedWork({ locale }: { locale: string }) {
     <Section id="work" index="01" label={t('label')} title={t('title')} intro={t('intro')}>
       <WorkList rows={rows} labels={{ project: t('colProject'), category: t('colCategory'), year: t('colYear'), view: t('viewShort'), inDevelopment: t('inDevelopment') }} />
 
-      <div className="mt-24 grid gap-10 md:mt-32 md:grid-cols-12 md:gap-8">
+      <div className="mt-24 grid grid-cols-1 gap-10 md:mt-32 md:grid-cols-12 md:gap-8">
         <Reveal className="md:col-span-3">
           <p className="label-mono flex items-center gap-2 text-accent">
             <span className="pulse-dot inline-block h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
@@ -42,13 +42,13 @@ export async function SelectedWork({ locale }: { locale: string }) {
             {t('demoLink')} <span aria-hidden="true">→</span>
           </Link>
         </Reveal>
-        <div className="md:col-span-9">
+        <div className="min-w-0 md:col-span-9">
           <DashboardLazy />
         </div>
       </div>
 
       {/* Niki: a calculator people can try before opening the real app */}
-      <div className="mt-24 grid gap-10 md:mt-32 md:grid-cols-12 md:gap-8">
+      <div className="mt-24 grid grid-cols-1 gap-10 md:mt-32 md:grid-cols-12 md:gap-8">
         <Reveal className="md:col-span-3">
           <p className="label-mono flex items-center gap-2 text-accent">
             <span className="pulse-dot inline-block h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
@@ -78,7 +78,7 @@ export async function SelectedWork({ locale }: { locale: string }) {
             </Link>
           </div>
         </Reveal>
-        <div className="md:col-span-9">
+        <div className="min-w-0 md:col-span-9">
           <NikiDemoLazy />
         </div>
       </div>
