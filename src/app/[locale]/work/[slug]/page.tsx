@@ -49,6 +49,8 @@ export default async function CaseStudyPage({ params }: Params) {
   // Projects with an interactive demo show it in place of the hero image
   const [hero, ...rest] = p.media;
   const gallery = p.calculatorDemo ? p.media : rest;
+  // Only show results that are real numbers, never [METRIC] placeholders
+  const results = p.results.filter((r) => !r.value.includes('['));
 
   return (
     <article>
@@ -169,20 +171,21 @@ export default async function CaseStudyPage({ params }: Params) {
           </ul>
         </Block>
 
+        {results.length > 0 && (
         <Block index="04" label={t('results')}>
           <ul className="grid gap-10 sm:grid-cols-3">
-            {p.results.map((r, i) => (
+            {results.map((r, i) => (
               <li key={i} className="border-t border-line-strong pt-5">
                 <p className="font-display text-display-md text-fg">{r.value}</p>
                 <p className="mt-3 text-sm text-muted">{l(r.label, locale)}</p>
               </li>
             ))}
           </ul>
-          <p className="label-mono mt-8 text-faint">{t('resultsNote')}</p>
         </Block>
+        )}
 
         {gallery.length > 0 && (
-          <Block index="05" label={t('gallery')}>
+          <Block index={results.length > 0 ? '05' : '04'} label={t('gallery')}>
             <div className="grid items-start gap-10 md:grid-cols-2">
               {gallery.map((m, i) => (
                 <Reveal key={i} delay={i * 0.06} className={m.frame === 'browser' && gallery.length % 2 === 1 && i === gallery.length - 1 ? 'md:col-span-2' : ''}>

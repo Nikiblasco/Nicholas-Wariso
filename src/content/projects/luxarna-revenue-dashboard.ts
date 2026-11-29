@@ -5,6 +5,7 @@ const project: Project = {
   name: 'Luxarna Revenue Dashboard',
   category: { en: 'Revenue analytics', fr: 'Analyse des revenus' },
   year: '2026',
+  repoUrl: 'https://github.com/Nikiblasco/Analyitcs-Revenue-dashboards',
   role: { en: 'Design and development', fr: 'Design et développement' },
   stack: ['[CONFIRM STACK]', 'TypeScript', 'PostgreSQL'],
   summary: {

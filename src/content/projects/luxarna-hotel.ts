@@ -5,6 +5,7 @@ const project: Project = {
   name: 'Luxarna Hotel',
   category: { en: 'Direct booking website', fr: 'Site de réservation directe' },
   year: '2026',
+   repoUrl: 'https://github.com/Nikiblasco/LuxarnaHotelSpa',
   role: { en: 'Design and development', fr: 'Design et développement' },
   stack: ['[CONFIRM STACK]', 'TypeScript', 'Stripe'],
   liveUrl: 'https://luxarnahotel.com',
