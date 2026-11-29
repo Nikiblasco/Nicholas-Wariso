@@ -4,7 +4,7 @@ import { routing } from '@/i18n/routing';
 
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
-export const alt = 'Nicholas Wariso-Elvis, web developer in Montréal';
+export const alt = 'Nicholas Wariso, web developer in Montréal';
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -26,7 +26,7 @@ export default async function OgImage({ params }: { params: Promise<{ locale: st
           <polyline points={pts} fill="none" stroke="#c6f36b" strokeOpacity="0.5" strokeWidth="2" />
         </svg>
         <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 22, color: '#8a8a85', fontFamily: 'monospace' }}>
-          <span>NICHOLAS WARISO-ELVIS</span>
+          <span>Nicholas Wariso</span>
           <span style={{ color: '#c6f36b' }}>MONTRÉAL · EN / FR</span>
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', fontSize: 68, lineHeight: 1.02, letterSpacing: -2, fontFamily: 'serif' }}>

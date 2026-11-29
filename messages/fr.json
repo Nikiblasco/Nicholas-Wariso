@@ -1,6 +1,6 @@
 {
   "meta": {
-        "siteTitle": "Nicholas Wariso-Elvis | Développeur web au Québec",
+    "siteTitle": "Nicholas Wariso | Développeur web au Québec",
     "homeDescription": "Développeur web au Québec. Sites web, systèmes de réservation, tableaux de bord et outils d'IA pour les petites entreprises. Bilingue français/anglais.",
     "workTitle": "Projets choisis",
     "aboutTitle": "À propos",
@@ -48,7 +48,14 @@
     "demoBody": "C'est le vrai modèle d'interface, qui tourne dans votre navigateur. Changez la période et survolez les graphiques.",
     "demoLink": "Lire l'étude de cas",
     "viewShort": "Voir",
-    "inDevelopment": "En développement"
+    "inDevelopment": "En développement",
+    "calcEyebrow": "Démo en direct · PWA",
+    "calcTitle": "Niki, une calculatrice qui fait de vraies maths",
+    "calcBody": "Ma calculatrice scientifique, qui fait tourner du vrai Python dans le navigateur. Essayez la version allégée ici, puis ouvrez l'application complète.",
+    "calcPoint1": "Résolvez des équations avec des réponses exactes",
+    "calcPoint2": "Tracez n'importe quelle fonction en 2D ou en 3D",
+    "calcPoint3": "Installez-la sur votre téléphone comme une app",
+    "calcOpen": "Ouvrir Niki"
   },
   "dashboard": {
     "title": "Aperçu des revenus",
@@ -167,6 +174,40 @@
     "label": "Bons mots",
     "title": "Ce que disent les clients."
   },
+  "faq": {
+    "label": "FAQ",
+    "title": "Des réponses claires.",
+    "items": [
+      {
+        "q": "Qui est Nicholas Wariso?",
+        "a": "Nicholas Wariso (aussi appelé Nick Wariso) est un développeur web bilingue français/anglais basé à Montréal, au Québec. Il conçoit des sites web, des systèmes de réservation, des tableaux de bord, des outils internes et des fonctions d'IA pour les petites entreprises."
+      },
+      {
+        "q": "Combien coûte un site web?",
+        "a": "Les projets commencent à 500 $ CA pour un site web simple. Les systèmes de réservation, tableaux de bord et applications sur mesure sont estimés après un appel découverte gratuit de 30 minutes, selon vos besoins. Vous recevez un prix clair avant le début des travaux."
+      },
+      {
+        "q": "Travaillez-vous en français?",
+        "a": "Oui. Je travaille en français et en anglais, et chaque site que je conçois peut être entièrement bilingue pour les clients du Québec."
+      },
+      {
+        "q": "Où êtes-vous basé, et avec qui travaillez-vous?",
+        "a": "Je suis basé à Montréal et je travaille avec des petites entreprises partout au Québec, ailleurs au Canada et à distance : hôtels, entreprises de services et toute équipe qui gère ses opérations dans des tableurs."
+      },
+      {
+        "q": "Combien de temps dure un projet?",
+        "a": "Vous voyez un prototype fonctionnel en environ deux semaines. La plupart des projets sont lancés entre la semaine 3 et la semaine 5, selon un échéancier clair établi avant le début du développement."
+      },
+      {
+        "q": "Offrez-vous du soutien après le lancement?",
+        "a": "Oui. Après le lancement, je reste votre contact direct pour les corrections, les améliorations et le soutien mensuel. Pas de file de billets : vous parlez au développeur qui a construit votre logiciel."
+      },
+      {
+        "q": "Comment commencer?",
+        "a": "Envoyez un message par la page de contact ou écrivez à nicholaswariso@gmail.com. Je réponds en 24 à 48 heures."
+      }
+    ]
+  },
   "cta": {
     "title": "Construisons quelque chose.",
     "body": "Dites-moi ce qui ralentit votre entreprise. Je vous dirai honnêtement si un logiciel sur mesure est la solution.",
@@ -208,11 +249,11 @@
     "label": "À propos",
     "title": "Un seul développeur, proche des gens qui utilisent le logiciel.",
     "story": [
-      "Je suis Nicholas Wariso-Elvis, développeur web basé à Montréal. Je conçois des logiciels pour les petites entreprises : le site de réservation que voient les clients, et les outils que l'équipe utilise en coulisses.",
+      "Je suis Nicholas Wariso, développeur web basé à Montréal. Je conçois des logiciels pour les petites entreprises : le site de réservation que voient les clients, et les outils que l'équipe utilise en coulisses.",
       "[PLACEHOLDER : comment vous êtes arrivé à ce travail. Par exemple, le moment où vous avez vu une équipe d'hôtel tout gérer dans des tableurs et avez décidé de construire quelque chose de mieux.]",
       "La plupart de mes clients n'ont pas de service informatique. Ils ont besoin de quelqu'un qui comprend l'entreprise, conçoit le bon outil et le construit correctement, sans une équipe de dix personnes entre les deux. C'est ce que je fais."
     ],
-    "photoAlt": "Portrait de Nicholas Wariso-Elvis",
+    "photoAlt": "Portrait de Nicholas Wariso",
     "photoPlaceholder": "Photo à venir",
     "howLabel": "Ma façon de travailler",
     "how": [
@@ -316,5 +357,52 @@
     "body": "Le lien est peut-être ancien, ou la page a été déplacée. Les projets, eux, sont toujours là.",
     "home": "Retour à l'accueil",
     "work": "Voir les projets"
+  },
+  "niki": {
+    "aria": "Démo interactive de la calculatrice Niki",
+    "demo": "Démo en direct",
+    "loading": "Chargement de la démo Niki…",
+    "angle": "Mode d'angle",
+    "hint": "Tapez n'importe quoi : 2x + 3 = 11, sin(30), x^2 − y^2… ou touchez un exemple ci-dessous.",
+    "placeholder": "Tapez un problème de maths…",
+    "equals": "Calculer",
+    "keypad": "Clavier",
+    "keyboard": "Clavier du téléphone",
+    "del": "Effacer",
+    "clear": "Tout effacer",
+    "graph": "Graphique",
+    "zoomIn": "Zoom avant",
+    "zoomOut": "Zoom arrière",
+    "reset": "Réinitialiser la vue",
+    "hint2d": "Glissez pour déplacer · survolez pour suivre",
+    "hint3d": "Glissez pour faire pivoter",
+    "plotted2d": "Tracé sur le graphique →",
+    "plotted3d": "Dessiné en surface 3D →",
+    "try": "Essayez",
+    "python": "Résolu de façon symbolique par Python (SymPy) dans l'application complète",
+    "pythonShort": "Python dans l'application complète",
+    "symbolic": "Les maths symboliques comme celles-ci (intégrales, dérivées, limites, matrices) tournent en vrai Python dans l'application complète.",
+    "openFull": "Essayer dans l'application complète",
+    "error": "Cette démo n'a pas pu lire cette expression. L'application complète en comprend beaucoup plus.",
+    "true": "Vrai",
+    "false": "Faux",
+    "noReal": "Aucune solution réelle",
+    "note": {
+      "factored": "Factorisé :",
+      "complex": "Racines complexes, aucune solution réelle",
+      "double": "Une racine double",
+      "numeric": "Solution numérique",
+      "none": "Recherche pour −50 ≤ x ≤ 50",
+      "exact": "Solution exacte"
+    },
+    "presets": {
+      "saddle": "Selle",
+      "ripples": "Ondulations",
+      "egg": "Boîte à œufs",
+      "hill": "Colline gaussienne"
+    },
+    "pwaTitle": "Installez-la comme une application",
+    "pwaBody": "Niki est une PWA. Sur iPhone, ouvrez-la dans Safari et touchez Partager → Sur l'écran d'accueil. Sur Android, touchez ⋮ → Installer l'application. Elle s'ouvre ensuite en plein écran comme une vraie app et continue de fonctionner hors ligne après le premier chargement.",
+    "open": "Ouvrir Niki"
   }
 }

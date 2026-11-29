@@ -9,6 +9,7 @@ import { RevealText, Reveal } from '@/components/motion/Reveal';
 import { Media } from '@/components/work/Media';
 import { NextProject } from '@/components/work/NextProject';
 import { DashboardLazy } from '@/components/dashboard/DashboardLazy';
+import { NikiDemoLazy } from '@/components/niki/NikiDemoLazy';
 import { SectionLabel } from '@/components/ui/SectionLabel';
 import { site } from '@/lib/site';
 
@@ -45,7 +46,9 @@ export default async function CaseStudyPage({ params }: Params) {
   if (!p) notFound();
   const t = await getTranslations({ locale, namespace: 'caseStudy' });
   const next = getNextProject(slug);
-  const [hero, ...gallery] = p.media;
+  // Projects with an interactive demo show it in place of the hero image
+  const [hero, ...rest] = p.media;
+  const gallery = p.calculatorDemo ? p.media : rest;
 
   return (
     <article>
@@ -99,7 +102,7 @@ export default async function CaseStudyPage({ params }: Params) {
               </a>
             )}
             <a
-              href={site.links.github}
+              href={p.repoUrl ?? site.links.github}
               target="_blank"
               rel="noopener noreferrer"
               className="label-mono inline-flex items-center gap-2 text-muted transition-colors hover:text-fg"
@@ -109,7 +112,15 @@ export default async function CaseStudyPage({ params }: Params) {
           </div>
         </Reveal>
 
-        {hero && (
+        {p.calculatorDemo ? (
+          <Reveal immediate delay={0.2} className="mt-16 md:mt-24">
+            <p className="label-mono mb-6 flex items-center gap-2 text-accent">
+              <span className="pulse-dot inline-block h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
+              {t('demo')}
+            </p>
+            <NikiDemoLazy />
+          </Reveal>
+        ) : hero && (
           <Reveal immediate delay={0.2} className="mt-16 md:mt-24">
             <Media item={hero} slug={p.slug} previewLines={p.previewLines} locale={locale} url={p.liveUrl?.replace(/^https?:\/\//, '')} priority />
           </Reveal>

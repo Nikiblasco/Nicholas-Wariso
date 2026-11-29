@@ -1,6 +1,6 @@
 # nicholaswariso.com
 
-Portfolio for Nicholas Wariso-Elvis. Next.js 16 (App Router), TypeScript, Tailwind CSS 4,
+Portfolio for Nicholas Wariso. Next.js 16 (App Router), TypeScript, Tailwind CSS 4,
 Motion, Lenis, next-intl (EN/FR), Resend. Built for Vercel.
 
 ## Setup

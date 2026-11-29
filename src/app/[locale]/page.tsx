@@ -6,6 +6,7 @@ import { Process } from '@/components/sections/Process';
 import { Stack } from '@/components/sections/Stack';
 import { Testimonials } from '@/components/sections/Testimonials';
 import { ClosingCta } from '@/components/sections/ClosingCta';
+import { Faq } from '@/components/sections/Faq';
 
 export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -18,6 +19,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       <Process locale={locale} />
       <Stack locale={locale} />
       <Testimonials locale={locale} />
+      <Faq locale={locale} />
       <ClosingCta locale={locale} />
     </>
   );

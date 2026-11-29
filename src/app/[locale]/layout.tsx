@@ -50,7 +50,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 }
 
 // Only the namespaces client components need are sent to the browser
-const CLIENT_NAMESPACES = ['nav', 'dashboard', 'contact', 'footer'] as const;
+const CLIENT_NAMESPACES = ['nav', 'dashboard', 'contact', 'footer', 'niki'] as const;
 
 export default async function LocaleLayout({ children, params }: { children: ReactNode; params: Promise<{ locale: string }> }) {
   const { locale } = await params;

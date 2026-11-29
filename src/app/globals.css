@@ -542,3 +542,241 @@ html.has-cursor select {
     animation: none !important;
   }
 }
+/* FAQ */
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+/* ------------------------------------------------------------ Niki demo */
+/* Scoped look of the real Niki app: aurora, glass, cyan → violet → pink */
+.niki-demo {
+  --n-cyan: #5ef2ff;
+  --n-pink: #ff4fd8;
+  --n-violet: #8b5cff;
+  --n-text: #eef0ff;
+  --n-muted: #8a8fb5;
+  --n-grad: linear-gradient(135deg, var(--n-cyan), var(--n-violet) 55%, var(--n-pink));
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #07060f;
+  color: var(--n-text);
+  font-family: ui-rounded, 'SF Pro Rounded', var(--font-sans);
+  box-shadow: 0 40px 120px -40px rgba(139, 92, 255, 0.45);
+}
+.niki-aurora {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.niki-aurora span {
+  position: absolute;
+  width: 46rem;
+  height: 46rem;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.32;
+  animation: niki-drift 18s ease-in-out infinite alternate;
+}
+.niki-aurora span:nth-child(1) { background: var(--n-violet); top: -40%; left: -20%; }
+.niki-aurora span:nth-child(2) { background: var(--n-cyan); bottom: -50%; right: -20%; animation-delay: -6s; opacity: 0.22; }
+.niki-aurora span:nth-child(3) { background: var(--n-pink); top: 20%; left: 35%; width: 30rem; height: 30rem; opacity: 0.16; animation-delay: -12s; }
+@keyframes niki-drift { to { transform: translate(8rem, 5rem) scale(1.15); } }
+
+.niki-glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.niki-logo { font-size: 1.05rem; font-weight: 800; letter-spacing: 0.25em; }
+.niki-logo b { background: var(--n-grad); -webkit-background-clip: text; background-clip: text; color: transparent; margin-right: 0.3rem; }
+
+.niki-seg {
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.niki-seg button {
+  min-width: 2.75rem;
+  height: 1.75rem;
+  padding: 0 0.6rem;
+  border-radius: 9px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--n-muted);
+  transition: color 0.15s, background 0.15s, box-shadow 0.15s;
+}
+.niki-seg button:hover { color: var(--n-text); }
+.niki-seg button.on { color: #07060f; background: var(--n-grad); box-shadow: 0 3px 12px rgba(139, 92, 255, 0.45); }
+
+.niki-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 99px;
+  font-size: 0.7rem;
+  color: var(--n-muted);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.niki-status i { width: 7px; height: 7px; border-radius: 50%; background: #3dffa2; box-shadow: 0 0 10px #3dffa2; }
+
+.niki-display {
+  min-height: 9.5rem;
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow-x: auto;
+}
+.niki-main { font-family: 'Times New Roman', var(--font-display), serif; font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.25; }
+.niki-main sup { font-size: 0.6em; }
+.niki-fx { color: var(--n-muted); font-size: 0.8em; }
+.niki-approx { margin-top: 0.5rem; color: var(--n-cyan); font-size: 0.95rem; text-shadow: 0 0 14px rgba(94, 242, 255, 0.5); }
+.niki-note { margin-top: 0.5rem; color: var(--n-muted); font-size: 0.82rem; line-height: 1.5; }
+.niki-hint { color: var(--n-muted); font-size: 0.9rem; line-height: 1.7; max-width: 30ch; }
+.niki-error { color: #ff7a90; font-size: 0.95rem; }
+.niki-link { display: inline-block; margin-top: 0.75rem; font-size: 0.85rem; color: var(--n-cyan); text-decoration: underline; text-underline-offset: 4px; }
+.niki-badge { margin-top: 0.75rem; display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.72rem; color: var(--n-muted); }
+.niki-py {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 0.4rem;
+  padding: 0.05rem 0.35rem;
+  border-radius: 5px;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 600;
+  color: #07060f;
+  background: linear-gradient(135deg, #ffd43b, #4b8bbe);
+}
+.niki-badge .niki-py { margin-left: 0; }
+
+.niki-input { display: flex; gap: 0.5rem; padding: 0.5rem; transition: box-shadow 0.25s, border-color 0.25s; }
+.niki-input:focus-within { border-color: var(--n-cyan); box-shadow: 0 0 0 1px var(--n-cyan), 0 0 30px rgba(94, 242, 255, 0.25); }
+.niki-input input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  color: var(--n-text);
+  font: 1rem var(--font-mono);
+  padding: 0.6rem 0.75rem;
+}
+.niki-input input::placeholder { color: var(--n-muted); }
+.niki-input button {
+  width: 3.25rem;
+  border-radius: 14px;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #07060f;
+  background: var(--n-grad);
+  box-shadow: 0 6px 24px rgba(139, 92, 255, 0.5);
+  transition: transform 0.12s;
+}
+.niki-input button:active { transform: scale(0.92); }
+
+.niki-keypad { padding: 0.6rem; display: flex; flex-direction: column; gap: 0.6rem; }
+.niki-tabs { display: flex; gap: 0.25rem; }
+.niki-tabs button { padding: 0.4rem 0.75rem; border-radius: 10px; font-size: 0.8rem; font-weight: 600; color: var(--n-muted); transition: color 0.15s, background 0.15s; }
+.niki-tabs button:hover { color: var(--n-text); }
+.niki-tabs button.on { color: #07060f; background: linear-gradient(135deg, var(--n-cyan), var(--n-violet)); }
+.niki-ctl {
+  min-width: 2.25rem;
+  height: 2rem;
+  padding: 0 0.5rem;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  color: var(--n-text);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: transform 0.12s, border-color 0.2s;
+}
+.niki-ctl:hover { border-color: rgba(94, 242, 255, 0.6); }
+.niki-ctl:active { transform: scale(0.92); }
+.niki-ctl.on { border-color: var(--n-cyan); color: var(--n-cyan); }
+.niki-ctl.ac { color: var(--n-pink); border-color: rgba(255, 79, 216, 0.4); font-weight: 700; }
+
+.niki-pad { display: grid; gap: 0.4rem; }
+.niki-pad.cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.niki-pad.cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.niki-key {
+  height: 2.6rem;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--n-text);
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: transform 0.12s, box-shadow 0.2s, border-color 0.2s;
+}
+.niki-key:hover { border-color: rgba(255, 255, 255, 0.28); }
+.niki-key:active { transform: scale(0.93); box-shadow: 0 0 18px rgba(94, 242, 255, 0.35); border-color: var(--n-cyan); }
+.niki-key.op { color: var(--n-cyan); background: rgba(94, 242, 255, 0.07); border-color: rgba(94, 242, 255, 0.22); }
+.niki-key.var { color: var(--n-pink); font-style: italic; background: rgba(255, 79, 216, 0.07); border-color: rgba(255, 79, 216, 0.22); }
+.niki-key.fn { font-size: 0.85rem; }
+
+.niki-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4rem 0.75rem;
+  border-radius: 11px;
+  font-size: 0.75rem;
+  color: var(--n-text);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  white-space: nowrap;
+  transition: transform 0.12s, border-color 0.2s, box-shadow 0.2s;
+}
+.niki-chip:hover { border-color: rgba(94, 242, 255, 0.6); box-shadow: 0 0 16px rgba(94, 242, 255, 0.2); }
+.niki-chip:active { transform: scale(0.95); }
+.niki-chip.on { border-color: var(--n-cyan); color: var(--n-cyan); }
+
+.niki-pwa-icon {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 10px;
+  color: #07060f;
+  font-weight: 800;
+  background: var(--n-grad);
+}
+.niki-open {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.8rem 1.3rem;
+  border-radius: 99px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #07060f;
+  background: var(--n-grad);
+  box-shadow: 0 8px 30px rgba(139, 92, 255, 0.5);
+  transition: transform 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out);
+}
+.niki-open:hover { transform: translateY(-2px) scale(1.03); box-shadow: 0 12px 44px rgba(255, 79, 216, 0.55); }
+
+.niki-demo button:focus-visible,
+.niki-demo a:focus-visible { outline: 2px solid var(--n-cyan); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .niki-aurora span { animation: none; }
+}

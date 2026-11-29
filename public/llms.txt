@@ -1,0 +1,34 @@
+# Nicholas Wariso
+
+> Bilingual (English/French) web developer based in Montréal, Québec, Canada. Also known as Nick Wariso. Builds websites, booking systems, revenue and operations dashboards, internal staff tools, progressive web apps (PWAs) and AI features for small businesses. Projects start at $500 CAD.
+
+## About
+- Location: Montréal, Québec, Canada. Works with clients across Québec, Canada and remotely.
+- Languages: English and French. Every site can be fully bilingual.
+- Stack: Next.js, React, TypeScript, Tailwind CSS, Node.js, PostgreSQL, Supabase, Python, Stripe.
+- Contact: nicholaswariso@gmail.com, replies within 24 to 48 hours.
+
+## Services
+- Websites and web applications, including direct booking sites with online payments.
+- Revenue and operations dashboards that replace spreadsheets.
+- Internal tools for staff: check-in/out, housekeeping, shift handoffs, training.
+- Progressive web apps that install on iOS and Android and work offline.
+- Practical AI features: assistants, document and video analysis.
+
+## Pricing
+- Starts at $500 CAD for a simple website.
+- Booking systems, dashboards and custom apps are quoted after a free 30-minute discovery call.
+
+## Key pages
+- [Home (English)](https://www.nicholaswariso.com/)
+- [Accueil (Français)](https://www.nicholaswariso.com/fr)
+- [About](https://www.nicholaswariso.com/about)
+- [Contact](https://www.nicholaswariso.com/contact)
+
+## Selected work
+- [Luxarna Hotel – direct booking website](https://www.nicholaswariso.com/work/luxarna-hotel)
+- [Luxarna Revenue Dashboard](https://www.nicholaswariso.com/work/luxarna-revenue-dashboard)
+- [Luxarna Operations Tool](https://www.nicholaswariso.com/work/luxarna-operations)
+- [Luxarna Academy – staff training PWA](https://www.nicholaswariso.com/work/luxarna-academy)
+- [Niki – scientific calculator PWA with Python (SymPy) and 2D/3D graphing](https://www.nicholaswariso.com/work/niki-calculator) · live app: https://nikiblasco.github.io/Calculator-app-/
+- [NextPlay AI – AI football coaching app (in development)](https://www.nicholaswariso.com/work/nextplay-ai)

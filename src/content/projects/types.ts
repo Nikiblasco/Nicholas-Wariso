@@ -41,6 +41,8 @@ export type Project = {
   stack: string[];
   /** Public live URL, if the project is public. */
   liveUrl?: string;
+  /** Public GitHub repo for this project. Falls back to the GitHub profile. */
+  repoUrl?: string;
   summary: Localized;
   problem: Localized[];
   built: Localized[];
@@ -50,6 +52,8 @@ export type Project = {
   media: MediaItem[];
   /** Shows the interactive revenue dashboard on the case study page */
   hasLiveDemo?: boolean;
+  /** Shows the interactive Niki calculator demo on the case study page */
+  calculatorDemo?: boolean;
   /** Short words drawn inside the hover preview frame */
   previewLines: string[];
 };

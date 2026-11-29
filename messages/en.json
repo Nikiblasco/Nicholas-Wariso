@@ -1,6 +1,6 @@
 {
   "meta": {
-        "siteTitle": "Nicholas Wariso-Elvis | Web Developer in Québec",
+    "siteTitle": "Nicholas Wariso | Web Developer in Québec",
     "homeDescription": "Web developer in Québec. I build websites, booking systems, dashboards and AI tools for small businesses. Bilingual English/French.",
     "workTitle": "Selected work",
     "aboutTitle": "About",
@@ -29,7 +29,6 @@
     "titleLines": [
       "I build intelligent software",
       "that improves business efficiency"
-      
     ],
     "sub": "Direct booking sites, Operational and Revenue dashboards, Staff tools and AI features.",
     "ctaPrimary": "Book a discovery call",
@@ -49,7 +48,14 @@
     "demoBody": "This is the actual interface pattern, running in your browser. Switch the range and hover the charts.",
     "demoLink": "Read the case study",
     "viewShort": "View",
-    "inDevelopment": "In development"
+    "inDevelopment": "In development",
+    "calcEyebrow": "Live demo · PWA",
+    "calcTitle": "Niki, a calculator that does real maths",
+    "calcBody": "My scientific calculator, running real Python in the browser. Try the lightweight version here, then open the full app.",
+    "calcPoint1": "Solve equations and get exact answers",
+    "calcPoint2": "Graph any function in 2D or 3D",
+    "calcPoint3": "Install it on your phone like an app",
+    "calcOpen": "Open Niki"
   },
   "dashboard": {
     "title": "Revenue overview",
@@ -168,6 +174,40 @@
     "label": "Kind words",
     "title": "What clients say."
   },
+  "faq": {
+    "label": "FAQ",
+    "title": "Straight answers.",
+    "items": [
+      {
+        "q": "Who is Nicholas Wariso?",
+        "a": "Nicholas Wariso (also known as Nick Wariso) is a bilingual English/French web developer based in Montréal, Québec. He builds websites, booking systems, dashboards, internal tools and AI features for small businesses."
+      },
+      {
+        "q": "How much does a website cost?",
+        "a": "Projects start at $500 CAD for a simple website. Booking systems, dashboards and custom web apps are quoted after a free 30-minute discovery call, based on what you need. You get a clear price before any work begins."
+      },
+      {
+        "q": "Do you work in French?",
+        "a": "Yes. I work in English and French, and every site I build can be fully bilingual for clients in Québec."
+      },
+      {
+        "q": "Where are you based, and who do you work with?",
+        "a": "I'm based in Montréal and work with small businesses across Québec, the rest of Canada and remotely: hotels, service businesses and any team running its operations on spreadsheets."
+      },
+      {
+        "q": "How long does a project take?",
+        "a": "You see a working prototype in about two weeks. Most projects launch between week 3 and week 5, with a clear timeline agreed before development starts."
+      },
+      {
+        "q": "Do you offer support after launch?",
+        "a": "Yes. After launch I stay your direct contact for fixes, improvements and ongoing monthly support. No ticket queues: you talk to the developer who built your software."
+      },
+      {
+        "q": "How do I get started?",
+        "a": "Send a message through the contact page or email nicholaswariso@gmail.com. I reply within 24 to 48 hours."
+      }
+    ]
+  },
   "cta": {
     "title": "Let's build something.",
     "body": "Tell me what's slowing your business down. I'll tell you honestly whether a customized software is the answer.",
@@ -209,11 +249,11 @@
     "label": "About",
     "title": "One developer, close to the people who use the software.",
     "story": [
-      "I'm Nicholas Wariso-Elvis, a web developer based in Montréal. I build software for small businesses: the booking site guests see, and the tools the team uses behind the scenes.",
+      "I'm Nicholas Wariso, a web developer based in Montréal. I build software for small businesses: the booking site guests see, and the tools the team uses behind the scenes.",
       "[PLACEHOLDER: how you got into this work. For example, the moment you saw a hotel team running everything from spreadsheets and decided to build something better.]",
       "Most of my clients don't have an IT department. They need someone who can understand the business, design the right tool and build it properly, without a team of ten in between. That's the job I do."
     ],
-    "photoAlt": "Portrait of Nicholas Wariso-Elvis",
+    "photoAlt": "Portrait of Nicholas Wariso",
     "photoPlaceholder": "Photo coming soon",
     "howLabel": "How I work",
     "how": [
@@ -317,5 +357,52 @@
     "body": "The link may be old, or the page has moved. The work is still here.",
     "home": "Back to home",
     "work": "See the work"
+  },
+  "niki": {
+    "aria": "Interactive demo of the Niki calculator",
+    "demo": "Live demo",
+    "loading": "Loading the Niki demo…",
+    "angle": "Angle mode",
+    "hint": "Type anything: 2x + 3 = 11, sin(30), x^2 − y^2… or tap an example below.",
+    "placeholder": "Type a maths problem…",
+    "equals": "Calculate",
+    "keypad": "Keypad",
+    "keyboard": "Phone keyboard",
+    "del": "Delete",
+    "clear": "Clear",
+    "graph": "Graph",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "reset": "Reset view",
+    "hint2d": "Drag to pan · hover to trace",
+    "hint3d": "Drag to rotate",
+    "plotted2d": "Plotted on the graph →",
+    "plotted3d": "Drawn as a 3D surface →",
+    "try": "Try",
+    "python": "Solved symbolically by Python (SymPy) in the full app",
+    "pythonShort": "Python in the full app",
+    "symbolic": "Symbolic maths like this (integrals, derivatives, limits, matrices) runs on real Python inside the full app.",
+    "openFull": "Try it in the full app",
+    "error": "This demo couldn't read that one. The full app understands a lot more.",
+    "true": "True",
+    "false": "False",
+    "noReal": "No real solution",
+    "note": {
+      "factored": "Factored:",
+      "complex": "Complex roots, no real solution",
+      "double": "One double root",
+      "numeric": "Numeric solution",
+      "none": "Searched −50 ≤ x ≤ 50",
+      "exact": "Exact solution"
+    },
+    "presets": {
+      "saddle": "Saddle",
+      "ripples": "Ripples",
+      "egg": "Egg crate",
+      "hill": "Gaussian hill"
+    },
+    "pwaTitle": "Install it like an app",
+    "pwaBody": "Niki is a PWA. On iPhone, open it in Safari and tap Share → Add to Home Screen. On Android, tap ⋮ → Install app. It then opens full-screen like a native app and keeps working offline after the first load.",
+    "open": "Open Niki"
   }
 }

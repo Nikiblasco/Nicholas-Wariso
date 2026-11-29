@@ -1,6 +1,6 @@
 
 export const site = {
-  name: 'Nicholas Wariso-Elvis',
+  name: 'Nicholas Wariso',
   shortName: 'Nicholas Wariso',
   monogram: 'NW',
   email: 'nicholaswariso@gmail.com',

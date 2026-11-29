@@ -5,13 +5,14 @@ import luxarnaRevenue from './luxarna-revenue-dashboard';
 import luxarnaOperations from './luxarna-operations';
 import luxarnaAcademy from './luxarna-academy';
 import nextplay from './nextplay-ai';
+import niki from './niki-calculator';
 
 /**
  * Order here is the order on the site.
  * To add a project: create a file next to these, import it, add it to the array.
  * Drop its media into /public/work/[slug]/ and reference it in `media`.
  */
-export const projects: Project[] = [luxarnaHotel, luxarnaRevenue, luxarnaOperations, luxarnaAcademy, nextplay];
+export const projects: Project[] = [niki, luxarnaHotel, luxarnaRevenue, luxarnaOperations, luxarnaAcademy, nextplay];
 
 export function getProject(slug: string) {
   return projects.find((p) => p.slug === slug);
