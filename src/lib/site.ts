@@ -7,7 +7,7 @@ export const site = {
   googleVerification: '_ez5U_3vDZRWqh7kal0BjwhupWlmRmIa5qZhZFbQCHg',
   city: 'Montréal',
   timeZone: 'America/Toronto',
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://nicholaswariso.com',
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.nicholaswariso.com',
   links: {
     github: 'https://github.com/Nikiblasco',
     // Set to a URL string to show LinkedIn again in the footer, contact page and SEO
