@@ -13,7 +13,7 @@ export const site = {
     // Set to a URL string to show LinkedIn again in the footer, contact page and SEO
     linkedin: null as string | null,
     // REPLACE: your Calendly link
-    calendly: 'https://calendly.com/REPLACE-ME',
+    calendly: 'https://calendly.com/nicholaswariso/30min',
   },
   /** Flip to true once real testimonials exist in content/testimonials.ts */
   showTestimonials: false,
